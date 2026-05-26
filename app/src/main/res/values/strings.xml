@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Just APKs</string>
+
+    <!-- Empty State -->
+    <string name="empty_state_no_apps">No apps found</string>
+    <string name="empty_state_no_search_results">No apps found for your search</string>
+
+    <!-- Search Bar -->
+    <string name="search_placeholder">Search apps…</string>
+    <string name="search_toggle_system_apps">Toggle System Apps</string>
+
+    <!-- App Item -->
+    <string name="app_item_extract_content_description">Extract APK</string>
+
+    <!-- Extraction Dialog -->
+    <string name="extraction_dialog_title">Extraction Complete!</string>
+    <string name="extraction_dialog_close">Close</string>
+    <string name="extraction_dialog_success_icon_description">Success Icon</string>
+
+    <!-- ViewModel Messages -->
+    <string name="extraction_success_message">Saved to: %1$s</string>
+    <string name="extraction_failure_message">Failed: %1$s</string>
+</resources>
